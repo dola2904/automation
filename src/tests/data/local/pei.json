@@ -1,0 +1,71 @@
+[
+  {
+    "Year": "2025-2026",
+    "Scenario": 0,
+    "StudentSieId": "24509031",
+    "Amendment": false,
+    "BackUp": false,
+    "AdditionalQuestion1": true,
+    "AdditionalQuestion2": true,
+    "AdditionalQuestion3": false,
+    "AdditionalQuestion4": false,
+    "AdditionalQuestion5": false,
+    "FromDB": false,
+    "DraftPEI": false
+  },
+  {
+    "Year": "2025-2026",
+    "Scenario": 1,
+    "StudentSieId": "34723332",
+    "Amendment": false,
+    "BackUp": false,
+    "AdditionalQuestion1": true,
+    "AdditionalQuestion2": true,
+    "AdditionalQuestion3": false,
+    "AdditionalQuestion4": false,
+    "AdditionalQuestion5": false,
+    "FromDB": false,
+    "DraftPEI": false
+  },
+  {
+    "Year": "2025-2026",
+    "Scenario": 2,
+    "StudentSieId": "24509031",
+    "Amendment": true,
+    "BackUp": true,
+    "AdditionalQuestion1": true,
+    "AdditionalQuestion2": true,
+    "AdditionalQuestion3": false,
+    "AdditionalQuestion4": false,
+    "AdditionalQuestion5": false,
+    "FromDB": false,
+    "DraftPEI": false
+  },
+  {
+    "Year": "2025-2026",
+    "Scenario": 3,
+    "StudentSieId": "24509031",
+    "Amendment": true,
+    "BackUp": true,
+    "AdditionalQuestion1": true,
+    "AdditionalQuestion2": true,
+    "AdditionalQuestion3": false,
+    "AdditionalQuestion4": false,
+    "AdditionalQuestion5": false,
+    "FromDB": false,
+    "DraftPEI": false
+  },
+  {
+    "Scenario": 4,
+    "StudentSieId": "24555014",
+    "Amendment": true,
+    "BackUp": true,
+    "AdditionalQuestion1": true,
+    "AdditionalQuestion2": true,
+    "AdditionalQuestion3": false,
+    "AdditionalQuestion4": false,
+    "AdditionalQuestion5": false,
+    "FromDB": false,
+    "DraftPEI": false
+  }
+]

@@ -1,0 +1,30 @@
+{
+    "provider": {
+      "username" : "proortizlui",
+      "password" : "123456"
+    },
+    "adminProvider": {
+      "username" : "scartagena2",
+      "password" : "123456"
+    },
+    "especialista": {
+      "username" : "muizam",
+      "password" : "123456"
+    },
+    "adminIL": {
+      "username" : "stephaniec",
+      "password" : "123456"
+    },
+    "administrador": {
+      "username" : "scartagena2",
+      "password" : "123456"
+    },
+    "providerDE": {
+      "username" : "procastilloadi",
+      "password" : "123456"
+    },
+    "providerA": {
+      "username" : "protorresjea",
+      "password" : "123456"
+    }
+}

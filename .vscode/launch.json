@@ -1,0 +1,29 @@
+{
+  "type": "node",
+  "request": "launch",
+  "name": "Debug Cucumber Tests (Custom Profile)",
+  "program": "${workspaceFolder}/node_modules/@cucumber/cucumber/bin/cucumber.js",
+  "args": [
+      "--require-module",
+      "ts-node/register",
+      "--require",
+      "./src/tests/steps/**/*.ts",
+      "./src/tests/features/**/*.feature",
+      "--format",
+      "progress",
+      
+  ],
+  "cwd": "${workspaceFolder}",
+  "console": "integratedTerminal",
+  "configurations": [
+  {
+    "name": "Attach",
+    "port": 9229,
+    "request": "attach",
+    "skipFiles": [
+      "<node_internals>/**"
+    ],
+    "type": "node"
+  }
+  ]
+}
